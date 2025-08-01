@@ -33,7 +33,7 @@ public class GameEngine {
             ElementoTabuleiro elemento = tabuleiro[pos.getX()][pos.getY()];
 
             
-            if (jogador.jaVisitou(pos) && jogador.getMovimentos() != 0) {
+            if (!jogador.jaVisitou(pos) && jogador.getMovimentos() != 0) {
                 System.out.println("⚠️ Você já esteve aqui.");
             } else {
                 int pontos = elemento.interagir();
